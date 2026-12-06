@@ -53,6 +53,7 @@ These are required for the adaptive loop to generate interventional data ( #der-
 ## Working Notes
 
 - **The nominal-agent class now has dynamics (2026-06-11).** #der-severed-actuation-dynamics studies *demotion into* this class: an agency-scope agent whose world-kernel loses interventional contrast on its external sphere (agency death, #def-death-as-factor-loss (D3)) becomes nominal toward $\Omega$ — with derived consequences (interventional-structure freeze, truthful impotence-learning, a learned-helplessness absorbing state). The "boxed consciousness" reach in the gold below is realized there.
+- **Condition 3 is implied by condition 4 (2026-12-05, agent-proposed).** Condition 4 begins "there exist distinct actions", so it implies $\lvert\mathcal{A}\rvert \geq 2$. `#scope-adaptive-system` says the parallel thing of its own two conditions ("Condition 1 implies this one rather than adding to it … it is kept as the visible gate"); a remark of the same kind would fit here. And for the open naming question on "nominal": nominal agents as defined here are strictly wider than `#post-causal-structure`'s zero coupling (the instance is in that segment's Working Notes).
 
 ### Incidental audit gold (lift 2026-05-30)
 
